@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'about_page.dart';
 import 'project.dart';
+import 'contact.dart';
 
 
 class ProfileScreen extends StatelessWidget {
@@ -234,8 +235,22 @@ class ProfileScreen extends StatelessWidget {
               ],
             ),
 
-            const SizedBox(height: 20),
+            ElevatedButton.icon(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const ContactPage(),
+                  ),
+                );
+              },
+              icon: const Icon(Icons.contact_mail),
+              label: const Text('Contact Me'),
+            ),
 
+            
+
+            const SizedBox(height: 20),
             // Email
             const ListTile(
               leading: Icon(
