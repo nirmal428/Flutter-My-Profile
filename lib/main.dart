@@ -1,6 +1,7 @@
 
 import 'package:flutter/material.dart';
 import 'pages/profile_screen.dart';
+import 'pages/skills.dart';
 
 void main() {
   runApp(const MyApp());

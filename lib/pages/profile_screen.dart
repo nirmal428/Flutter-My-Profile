@@ -1,7 +1,11 @@
 
 import 'package:flutter/material.dart';
+import 'package:portfolio/pages/skills.dart';
 import 'package:url_launcher/url_launcher.dart';
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'about_page.dart';
+import 'project.dart';
+
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -73,6 +77,7 @@ class ProfileScreen extends StatelessWidget {
               },
               child: const Text('About Me',
               style: TextStyle(
+                        height: 1.8,
                         fontSize: 20,
                         fontWeight: FontWeight.bold,
                       ),),
@@ -100,7 +105,8 @@ class ProfileScreen extends StatelessWidget {
                 ),
               ),
             ),
-
+ 
+            
             const SizedBox(height: 20),
 
             // Skills Heading
@@ -130,6 +136,38 @@ class ProfileScreen extends StatelessWidget {
               ],
             ),
 
+            const SizedBox(height: 12),
+            // View All Skills Button
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton.icon(
+                onPressed: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const SkillsPage(),
+                    ),
+                  );
+                },
+                icon: const Icon(Icons.arrow_forward),
+                label: const Text('View All Skills'),
+              ),
+            ),
+
+            ElevatedButton.icon(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const ProjectsPage(),
+                  ),
+                );
+              },
+              icon: const Icon(Icons.work),
+              label: const Text('View Projects'),
+            ),
+
+
             const SizedBox(height: 25),
 
             // Social Media Heading
@@ -158,7 +196,7 @@ class ProfileScreen extends StatelessWidget {
                       'https://github.com/nirmal428',
                     );
                   },
-                  icon: const Icon(Icons.code),
+                  icon: const FaIcon(FontAwesomeIcons.github),
                   iconSize: 32,
                   color: Colors.black,
                   tooltip: 'GitHub',
@@ -173,7 +211,7 @@ class ProfileScreen extends StatelessWidget {
                       'https://www.linkedin.com/in/nirmal-maurya/',
                     );
                   },
-                  icon: const Icon(Icons.work),
+                  icon: const FaIcon(FontAwesomeIcons.linkedin),
                   iconSize: 32,
                   color: Colors.blue,
                   tooltip: 'LinkedIn',
@@ -188,7 +226,7 @@ class ProfileScreen extends StatelessWidget {
                       'https://www.instagram.com/nirml_maurya/?hl=en',
                     );
                   },
-                  icon: const Icon(Icons.camera_alt),
+                  icon: const FaIcon(FontAwesomeIcons.instagram),
                   iconSize: 32,
                   color: Colors.pink,
                   tooltip: 'Instagram',
