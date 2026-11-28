@@ -11,7 +11,7 @@ import 'contact.dart';
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
 
-  // Open social media links
+
   Future<void> openSocialMedia(String url) async {
     final Uri uri = Uri.parse(url);
 
@@ -37,7 +37,6 @@ class ProfileScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-
             // Profile Photo
             const CircleAvatar(
               radius: 75,
@@ -49,7 +48,7 @@ class ProfileScreen extends StatelessWidget {
 
             const SizedBox(height: 15),
 
-            // Name
+        
             const Text(
               'Nirmal Maurya',
               style: TextStyle(
@@ -87,15 +86,13 @@ class ProfileScreen extends StatelessWidget {
 
             const SizedBox(height: 25),
 
-            // About Me
+            
             const Card(
               child: Padding(
                 padding: EdgeInsets.all(16),
                 child: Column(
                   children: [
-
                     SizedBox(height: 10),
-
                     Text(
                       'I am a developer interested in Flutter, '
                       'Artificial Intelligence and building '
@@ -110,7 +107,7 @@ class ProfileScreen extends StatelessWidget {
             
             const SizedBox(height: 20),
 
-            // Skills Heading
+            
             const Align(
               alignment: Alignment.centerLeft,
               child: Text(
@@ -124,7 +121,7 @@ class ProfileScreen extends StatelessWidget {
 
             const SizedBox(height: 10),
 
-            // Skills
+            
             const Wrap(
               spacing: 8,
               runSpacing: 8,
@@ -276,3 +273,4 @@ class ProfileScreen extends StatelessWidget {
     );
   }
 }
+
